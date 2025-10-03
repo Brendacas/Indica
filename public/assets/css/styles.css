@@ -1,0 +1,1004 @@
+/* ############## 000-GERAL ############## */
+p {
+    text-align: justify;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    flex-wrap: wrap;
+
+    background-color: #CCCCCC;
+}
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+.relative{
+    position: relative;
+}
+header, main, footer {
+    max-width: 1200px;
+    width: 100%;
+    min-width: 370px;
+}
+/* ############## 000-GERAL ############## */
+
+/* ############## 001-HEADER ############## */
+header {
+    max-height: 350px;
+}
+
+.indica_banner, .indica_banner_min {
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* ############## 002-NAV ############## */
+.nav-menu {
+    display:  flex;
+    flex-direction: row;
+    align-items: center;
+
+    height: 50px;
+    background: linear-gradient(180deg, #12239E 0%, #12239E 100%);
+}
+
+.nav-menu > a {
+    text-decoration:  none;
+}
+
+.nav-menu ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+.nav-menu ul li {
+    text-align: center;
+    width: 100%;
+}
+
+.nav-menu ul  li a {
+    display: block;
+    width: 100%;
+    padding: 16px 0;
+    color: white;
+    text-decoration:  none;
+}
+
+.nav-menu ul  li a:hover{
+    color: white;
+    background: linear-gradient(180deg, #118dff 0%, #118dff 100%);
+}
+/* ############## 002-NAV ############## */
+/* ############## 001-HEADER ############## */
+
+
+/* ############## 005-MAIN ############## */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0px 15px 0px;
+    max-height: 100%;
+
+    background-color: white;
+}
+/* ############## 005-MAIN ############## */
+
+/* ############## 003-FOOTER ############## */
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    height: 50px;
+
+    background: linear-gradient(180deg, #12239e 0%, #05031A 100%);
+}
+/* ############## 003-FOOTER ############## */
+
+/* ############## 004-PAGINAS ############## */
+/* ############## GERAL ############## */
+.container_info a {
+    text-decoration: none;
+}
+
+.container_info {
+    width: 90%;
+    max-width: 1150px;
+
+    padding: 10px;
+
+    background-color: white;
+    border-radius: 15px;
+    border: 4px solid #12239e;
+}
+
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 10px;
+
+    width: 200px;
+    height: 50px;
+
+    background: #12239e;
+    border: 2px solid #118dff;
+    border-radius: 10px;
+}
+
+.btn:hover {
+    border: 2px solid #120C61;
+    background: transparent
+}
+/* ############## GERAL ############## */
+
+/* ############## METODOLOGIA ############## */
+.container_group {
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+
+    width: 100%;
+    height: 100%;
+}
+
+.subindice  {
+    width: 24.6%;
+    max-height: 768px;
+
+    background-color: #b2c5fa;
+    border-radius: 10px  10px 10px 10px;
+}
+
+.title_subindice{
+    display: flex;
+    align-items: center ;
+    width: 100%;
+    height: 25%;
+
+    color: white;
+    text-align: center;
+    background-color: #12239E;
+    border-radius: 10px  10px 0px 0px;
+}
+
+.subindice ul{
+    padding: 0;
+    width: 100%;
+}
+
+.subindice ul li {
+    margin: 10px;
+    text-align: justify;
+    list-style: none;
+}
+
+.container_formula {
+   width: 100%;
+   height: 100px;
+}
+
+.img_formula{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.btn_tutorial {
+    width: 100%;
+    text-align: center;
+
+    color: white;
+    text-decoration: none;
+}
+
+.btn_tutorial:hover {
+
+    color: #12239E;
+
+}
+/* ############## METODOLOGIA ############## */
+
+/* ############## CONTATO ############## */
+
+/* ############## CONTATO ############## */
+
+/* ############## EQUIPE ############## */
+.container_space {
+    padding-bottom: 15px;
+}
+
+.container_profile{
+    display: flex;
+    flex-direction: row;
+   
+    border-bottom: solid 2px;
+    border-bottom-color:#030303;
+}
+
+.img_profile {
+    width: 20%;
+    padding: 5px;
+    background-color: #e7ecf8;
+    border-right: solid 2px;
+}
+
+.info_profile {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    background-color: #e7ecf8
+}
+
+.info_profile p {
+    height: 80%;
+    width: 100%;
+    font-size: 15px;
+    background-color: #e7ecf8;
+}
+
+.profile {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.btn_retratil {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 97%;
+    height: 50px;
+    cursor: pointer;
+    text-decoration: none;
+    background-color: #12239E;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    transition: all 0.3s ease;
+    padding: 10px 15px;
+    font-weight: bold;
+}
+
+.btn_retratil:hover {
+    background-color: #118dff;
+}
+
+.btn_lattes {
+    display:flexbox;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-bottom: 12px;
+    width: 40%;
+    height: 30%;
+    border-radius: 10px;
+
+    font-size: 14px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    background-color:#12239E ;
+}
+
+.btn_lattes:hover {
+    background-color: #118dff;
+}
+
+
+
+/* ############## EQUIPE ############## */
+/* ############## 004-PAGINAS ############## */
+
+
+/* ############## BOLETINS  ############## */
+/* ############## APRESENTACAO  ############## */
+.header_boletim {
+    text-align: center;
+
+    padding-left: 10px;
+    padding-right: 10px;
+
+    background: linear-gradient(180deg, #12239e 0%, #182e69 100%);
+}
+
+.container_indica, .container_uesc {
+    width: 20%;
+    height: 90%;
+    max-height: 270px;
+    object-fit: contain;
+}
+
+.container_text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 60%;
+    height: 100%;
+    max-height: 250px;
+
+}
+
+.container_text h1 {
+    color: white;
+    font-size: 3rem;
+}
+.container_text h2 {
+    color: white;
+    font-size: 2rem;
+}
+
+.img_indica{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.img_uesc{
+    width: 100%;
+    max-height: 270px;
+    height: 100%;
+
+    object-fit: contain;
+}
+/* ############## APRESENTACAO  ############## */
+
+/* ############## EDICAO ATUAL  ############## */
+.container_org {
+    display: flex;
+}
+
+.container_edicao {
+    width: 100%;
+    padding-right: 5px;
+}
+
+.container_pdf {
+    width: 30%;
+}
+
+.container_boletim {
+    margin: auto;
+    width: 100%;
+    height: 100%;
+}
+
+.img_boletim {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+.btn_edicao_atual {
+    font-size: 18px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    list-style: none;
+    color: white;
+    background-color: #12239E;
+
+    margin: 0px;
+    margin-top: 50px;
+}
+
+.btn_edicao_atual:hover {
+    background-color: #118dff;
+}
+/* ############## EDICAO ATUAL  ############## */
+
+/* ############## EDICAO ANUAL / TRIMESTRAL  ############## */
+.container_trimestre {
+    display: flex;
+    flex-direction: row;
+    justify-content: center; 
+    align-items: flex-start; 
+
+    width: 100%;
+    background-color: transparent; 
+    padding: 10px 0; 
+}
+
+.boletim_group {
+    width: 100%; 
+    height: auto; /* Deixa a altura se ajustar proporcionalmente */
+
+    padding: 0;
+    margin-bottom: 5px; 
+}
+
+.btn_boletim {
+    font-size: 18px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    background-color: #12239E;
+}
+
+.btn_boletim:hover {
+    background-color: #118dff
+}
+.btn_boletim_ano{
+    display:flexbox;
+    font-size: 18px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    background-color: #12239E;
+}
+.btn_boletim_ano:hover {
+    background-color: #118dff;
+}
+
+.boletins {
+    display: grid; 
+    flex-wrap: wrap; 
+    gap: 30px; 
+    padding-top: 10px; 
+    padding-bottom: 10px; 
+    padding-left: 10px;
+
+}
+
+.org_down_boletim {
+
+    width: 200px; 
+    text-align: center; /* Centraliza o conteúdo (imagem, p, a) */
+    margin-bottom: 10px; 
+}
+
+/* Ajusta o contêiner de edições Trimestrais/Anuais/Mensais */
+.new_container {
+    margin-bottom: 15px; /* Espaçamento entre as seções (Mensal, Trimestral, Anual) */
+}
+
+/* ############## EDICAO ANUAL / TRIMESTRAL / MENSAL  ############## */
+
+
+/* ############## BOLETINS  ############## */
+
+
+
+@media screen and (max-width: 535px) {
+    .img_uesc, .img_indica{
+        display: none;
+    }
+    .container_text h1 {
+        font-size: 2rem;
+    }
+    .container_text {
+        width: 100%;
+    }
+    .container_text h2 {
+        font-size: 1rem;
+    }
+    footer p{
+        font-size: 10px;
+    }
+
+    nav ul  li a {
+        padding: 6px 0;
+    }
+
+    .container_org {
+        flex-direction: row;
+    }
+
+    .container_pdf {
+        width: 100%;
+    }
+
+    .btn_edicao_atual {
+        margin-bottom: 10px;
+    }
+}
+
+@media screen and (max-width: 350px) {
+    footer p{
+        font-size: 9px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    header, main, footer {
+        max-width: 400px;
+        width: 100%;
+    }
+    /* ############## EQUIPE ############## */
+    h2 {
+        margin: 15px;
+    }
+    
+    .container_profile{
+        display:flex;
+        flex-direction: column;
+
+    }
+
+    .img_profile {
+        height: 100%;
+        width: 100%;
+        background-color: #b2c5fa;
+        border-right: 0px;
+    }
+
+    details {
+        list-style: none;
+        text-decoration: none;
+    }
+
+    summary {
+        list-style: none;
+        text-decoration: none;
+    }
+    .info_profile {
+        width: 100%;
+        background-color: #b2c5fa;
+        align-items: center;
+    }
+
+}
+.equipe {
+    font-family: Arial, sans-serif;
+}
+
+.equipe .tabs {
+    display: flex;
+    cursor: pointer;
+}
+
+.equipe .tab {
+    padding: 10px 20px;
+    background: #ddd;
+    margin-right: 15px;
+    border-radius: 5px;
+}
+
+.equipe .tab.active {
+    background: #12239E;
+    color: white;
+}
+
+.equipe .content {
+    display: none;
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-top: 10px;
+}
+
+.equipe .content.active {
+    display: block;
+}
+
+.equipe details {
+    margin-top: 10px;
+}
+
+.equipe .content.info_profile{
+    width: 100%;
+    background-color: #b2c5fa;
+    align-items: center;
+}
+
+@media screen and (max-width: 768px) {
+/* ############## METODOLOGIA ############## */
+    .container_group {
+        display: flex;
+        margin: auto;
+        flex-direction: column;
+        justify-content: space-between;
+
+        width: 100%;
+        height: 100%;
+    }
+
+    .subindice  {
+        width: 100%;
+        height: 100%;
+
+        background-color: #b2c5fa;
+        border-radius: 10px  10px 10px 10px;
+        margin-bottom: 10px;
+    }
+
+    .title_subindice{
+        display: flex;
+        align-items: center ;
+        justify-content: center;
+        width: 100%;
+        height: 25%;
+
+        color: white;
+        text-align: center;
+        background-color: #12239E;
+        border-radius: 10px  10px 0px 0px;
+    }
+/* ############## METODOLOGIA ############## */
+
+}
+  
+  /* Título do contato */
+  h2 {
+    padding-top: -10px;
+    align-self: auto;
+    font-size: 28px;
+    margin-top: 0px;    
+    margin-bottom: 40px; /
+  }
+  
+ 
+  .contato-lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 550px; 
+  }
+  
+  /* Itens individuais de contato */
+  .contato-item {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Espaço entre imagem e texto */
+    transition: transform 0.2s;
+  }
+  
+  /* Imagens dos ícones */
+  .contato-item img {
+    width: 40px;
+    height: 40px;
+  }
+    
+  .contato-info {
+    font-size: 16px;
+  }
+  
+  /* Cores para cada aba */
+  .instagram {
+    background-color: #E4405F;
+  }
+  
+  .facebook {
+    background-color: #118dff;
+  }
+  
+  .email {
+    background-color: #333333;
+  }
+  
+  .telefone {
+    background-color: #4CAF50;
+  }
+  
+  /* Efeito de hover */
+  .contato-item:hover {
+    transform: scale(1.05);
+  }
+
+@media screen and (max-width: 1020px) {
+    .container_trimestre {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+.container_centro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.new_container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 100%;
+
+}
+
+.org_down_boletim{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 230px;
+    height: 100%;
+
+  }
+  .year_item {
+    width: 100%; /* Ocupa 100% da largura disponível */
+}
+
+
+
+.filtros{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+
+}
+
+.ano_flex{
+    display: flex;
+    flex-direction: row;
+}
+
+
+#customers, #customTable {
+    font-family: Arial, Helvetica, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 1300px;
+}
+#customers td, #customers th, #customTable td, #customTable th {
+    border: 1px solid #b2c5fa;
+    padding: 5px;
+}
+
+#customTable {
+    text-align: center;
+}
+
+#customTable tr:nth-child(even){background-color: #f2f2f2;}
+#customTable tr:hover {background-color: #b2c5fa;}
+#customers tr:nth-child(even){background-color: #f2f2f2;}
+#customers tr:hover {background-color: #b2c5fa;}
+#customers th, #customTable th{
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: center;
+    background-color: #12239E;
+    color: white;
+}
+
+.tabela_teste{
+    font-size: x-small;
+}
+.org_filtros{
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+}
+
+.alinhamento_filtros{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.comp_filtro{
+    width: 100%;
+    height: 100%;
+    margin-bottom: 15px;
+}
+
+.fechado{
+    width: 100%;
+    height:100%;
+}
+
+.container_filtros{
+    display: flex;
+    flex-direction: row;
+    height: 20%;
+    justify-content: space-around;
+}
+
+.oculto{
+    display: none;
+}
+
+.input_filter{
+    display: flex;
+    width: 100%;
+    justify-content: end;
+    margin-bottom: 15px;
+}
+
+.btn_filter{
+    width: 100px;
+    height: 40px;
+    color: white;
+    background-color: #12239e;
+
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.campo_index{
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    width: 100%;
+    height: 30px;
+}
+.paginator{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    list-style: none;
+}
+
+.relative{
+    position: absolute;
+    display: flex;
+    justify-content: space-around;
+}
+
+.flex{
+    display: flex;
+    justify-content: space-around;
+}
+
+.px-4{
+    position: relative;
+}
+
+.relative{
+    position: relative;
+}
+
+
+/* banner */
+.main-boletim{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.banner_inicio{
+    width: 100%;
+    height: 100%;
+}
+
+.banner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.org_position_banner{
+    height: 92px;
+    width: 317px;
+    position: fixed;
+    right: 0px;
+    bottom: 0px;
+    z-index: 1;
+    background-image: url(/assets/img/banner/Painel-InformativoINDICA_AMANA.png);
+    opacity: 0.8;
+    transition: 0.8s;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.covid19 {
+    height: 92px;
+    width: 317px;
+    position: fixed;
+    right: 0px;
+    bottom: 0px;
+    z-index: 1;
+    background-image: url(/assets/img/banner/Painel-InformativoINDICA_AMANA.png);
+    background-repeat: repeat-x;
+    opacity: 0.8;
+    transition: 0.8s;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+.covid19:hover {
+    opacity: 1;
+    transition: 0.8s;
+}
+
+
+.form-oculta{
+    display: none;
+}
+
+.desativado {
+    display: none;
+}
+
+
+
+.form-filter{
+    border-radius: 15px;
+    border: 4px solid #12239E;
+    padding: 10px;
+}
+
+.grafico{
+    display: none;
+ 
+}
+
+.org_tabela_filtro{
+    margin-top: 10px;
+    display: flex;
+    justify-content: flex-end;
+   
+}
+
+.distanciamento{
+    margin-left: 10px;
+}
+
+.canto {
+    display: flex;
+    justify-content: end;
+    width: 100%;
+}
+
+.distante{
+    display: flex;
+    justify-content: space-between;
+}
+
+.color-font{
+    color: #808080;
+}
+
+.text-line {
+    display: flex;
+    flex-direction: row;
+}
+
+
+
+.editorial-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    gap: 15px; /* Espaço entre os nomes */
+    margin-top: -1px;
+    padding: 0;
+    list-style: none;
+}
+
+.editorial-list li {
+    background-color: #e0e7ff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #12239E;
+    font-weight: 500;
+    text-align: center;
+    min-width: 250px; /* Mantém os blocos proporcionais */
+}
