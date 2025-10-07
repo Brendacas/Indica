@@ -203,15 +203,7 @@
                                 <p><b>Brenda Castro da Silva (COLCIC / UESC):</b> Discente do curso de Ciência da Computação da Universidade Estadual de Santa Cruz. É membro da equipe de Robótica (DEC/UESC).</p>
                             </div>
                         </div>
-                        <div class="container_profile">
-                            <div class="img_profile">
-                                    <img src="/assets/img/profile/icaro.png" class="profile">
-                            </div> 
-                            <div class="info_profile">
-                                <p><b>Icaro Santos Santana (COLECO/ UESC): </b> Discente do curso de Ciências Econômicas da Universidade Estadual de Santa Cruz. Especialista em Novos Negócios; atuou como Presidente de Projetos (Enactus/UESC). Atua nas áreas de Gestão Empresarial e Comercial. Áreas acadêmicas de interesse são Economia Regional e Gestão Econômica Empresarial.</p>
-
-                            </div>
-                        </div>
+                        
                         <div class="container_profile">
                             <div class="img_profile">
                                 <img src="/assets/img/profile/Victor.png" class="profile">
