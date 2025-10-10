@@ -3,6 +3,11 @@
 
 @section('content')
     <section id="contato" class="container_info">
+    <div class="Projeto">
+        <h3>Projeto Indica – Índice de Atividade Econômica Municipal </h3>
+        <h3>Departamento de Ciências Econômicas, Pavilhão Pedro Calmon, 1º andar</h3>
+    </div>
+
         <h2>Contato</h2>
         <ul class="contato-lista"> 
             <li>
@@ -25,7 +30,7 @@
                 <a href="mailto:indica@uesc.com" class="contato-item email">
                     <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email">
                     <span class="contato-titulo">Email</span>
-                    <span class="contato-info">indica@uesc.com</span>
+                    <span class="contato-info">indica@uesc.br</span>
                 </a>
             </li>
 

@@ -203,6 +203,22 @@
                                 <p><b>Brenda Castro da Silva (COLCIC / UESC):</b> Discente do curso de Ciência da Computação da Universidade Estadual de Santa Cruz. É membro da equipe de Robótica (DEC/UESC).</p>
                             </div>
                         </div>
+                        <div class="container_profile">
+                            <div class="img_profile">
+                                <img src="/assets/img/profile/isabelle.png" class="profile">
+                            </div>
+                            <div class="info_profile">
+                                <p><b>Isabelle Silva Andrade (COLECO/ UESC)</b> Discente do curso de Ciências Econômicas da Universidade Estadual de Santa Cruz. </p>
+                            </div>
+                        </div>
+                        <div class="container_profile">
+                            <div class="img_profile">
+                                <img src="/assets/img/profile/PedroSergio.png" class="profile">
+                            </div>
+                            <div class="info_profile">
+                                <p><b>Pedro Sérgio Martins Lima (COLCIC / UESC):</b> Discente do curso de Ciência da Computação da Universidade Estadual de Santa Cruz. É membro da equipe de Robótica (DEC/UESC).</p>
+                            </div>
+                        </div>
                         
                         <div class="container_profile">
                             <div class="img_profile">

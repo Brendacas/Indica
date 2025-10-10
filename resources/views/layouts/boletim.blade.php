@@ -23,7 +23,7 @@
             <nav class="nav-menu">
                 <ul>
                     <li><a href="/boletim/indica">Apresentação</a></li>
-                    <li><a href="/boletim/indica/corpo/editorial">Corpo Editorial</a></li>
+                    <li><a href="/boletim/indica/corpo/editorial">Expediente</a></li>
                     <li><a href="/boletim/indica/contato" >Contato</a></li>
                     <li><a href="/boletim/indica/edicao/atual" >Edição Atual</a></li>
                     <li><a href="/boletim/indica/edicoes/anteriores" >Edições Anteriores</a></li>
